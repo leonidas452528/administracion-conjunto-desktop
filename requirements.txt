@@ -1,0 +1,12 @@
+pandas>=2.0.0
+openpyxl>=3.1.0
+python-docx>=1.1.0
+PySide6>=6.6.0
+keyring>=24.0.0
+Pillow>=10.0.0
+
+# Para convertir las cartas de moroso a PDF. Usa Microsoft Word por COM
+# en Windows, por eso además necesita pywin32 - Word debe estar instalado
+# en el computador (lo normal en un equipo de administración).
+docx2pdf>=0.1.8
+pywin32>=306; sys_platform == "win32"
